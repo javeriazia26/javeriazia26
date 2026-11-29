@@ -72,7 +72,6 @@ class JaveriaZia:
 
 <div align="center">
   <table width="100%">
-    <!-- Row 1: flagship card -->
     <tr>
       <td colspan="2" align="center" valign="top">
         <h3>🕵️ ScholarHub User Activity Review <sub>(in progress)</sub></h3>
@@ -85,8 +84,6 @@ class JaveriaZia:
         <a href="https://github.com/javeriazia26/Splunk_Labs/tree/main/ScholarHub%20User%20Activity%20Review"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
       </td>
     </tr>
-
-    <!-- Row 2: Jirzo | JirFlux -->
     <tr>
       <td width="50%" align="center" valign="top">
         <h3>🧠 Jirzo <sub>(in progress)</sub></h3>
@@ -108,8 +105,6 @@ class JaveriaZia:
         <a href="https://jirflux.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-000000?style=flat&logo=vercel&logoColor=white" alt="Demo"/></a>
       </td>
     </tr>
-
-    <!-- Row 3: ScholarHub | Networking Labs -->
     <tr>
       <td width="50%" align="center" valign="top">
         <h3>🎓 Student Scholarship Hub</h3>
@@ -156,7 +151,6 @@ class JaveriaZia:
     <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"/>
   </p>
-
   <h3>🛡️ Security, Monitoring & Networking</h3>
   <p>
     <img src="https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white" alt="Splunk"/>
@@ -164,14 +158,12 @@ class JaveriaZia:
     <img src="https://img.shields.io/badge/OAuth%202.0-EB5424?style=flat&logo=auth0&logoColor=white" alt="OAuth"/>
     <img src="https://img.shields.io/badge/2FA-Authenticator-4285F4?style=flat&logo=googleauthenticator&logoColor=white" alt="2FA"/>
   </p>
-
   <h3>🤖 AI & ML</h3>
   <p>
     <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
     <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
     <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
   </p>
-
   <h3>🗄️ Databases</h3>
   <p>
     <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
@@ -180,7 +172,6 @@ class JaveriaZia:
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
     <img src="https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white" alt="SQLite"/>
   </p>
-
   <h3>🔧 Tools</h3>
   <p>
     <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
