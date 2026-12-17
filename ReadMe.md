@@ -1,6 +1,6 @@
 <!-- Header with animated typing effect -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B%2C+I'm+Javeria+Zia;BSCS+Student+%7C+Backend+Developer;Aspiring+SOC+Analyst+%7C+Cybersecurity;Building+Secure+Apps+%26+Learning+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B%2C+I'm+Javeria+Zia;BSCS+Student+%7C+Full Stack+Developer;Aspiring+SOC+Analyst+%7C+Cybersecurity;Building+Secure+Apps+%26+Learning+AI" alt="Typing SVG" />
 </div>
 
 <!-- Professional Banner -->
@@ -86,7 +86,7 @@ class JaveriaZia:
     </tr>
     <tr>
       <td width="50%" align="center" valign="top">
-        <h3>🧠 Jirzo <sub>(in progress)</sub></h3>
+        <h3>🧠 Jirzo <sub></sub></h3>
         <p>An agent that investigates user login behavior using supervised learning to identify potentially unusual login attempts.</p>
         <sub><b>Agent · Access Control · Rate Limiting · Anomaly Detection</b></sub>
       </td>
@@ -99,6 +99,7 @@ class JaveriaZia:
     <tr>
       <td align="center" valign="bottom">
         <a href="https://github.com/javeriazia26/AI_Labs/tree/main/JIRZO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://jirzo.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-000000?style=flat&logo=vercel&logoColor=white" alt="Demo"/></a>
       </td>
       <td align="center" valign="bottom">
         <a href="https://github.com/javeriazia26/Flask_Applications/tree/main/JirFlux%20App"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -133,7 +134,7 @@ class JaveriaZia:
 
 <div align="center">
   <h3>🌍 More projects on my portfolio</h3>
-  <a href="https://portfolio-jz26.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfolio--jz26.vercel.app-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://javeriazia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfolio--jz26.vercel.app-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </div>
 
 <hr>
